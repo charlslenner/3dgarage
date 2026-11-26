@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "Garage 3D – Interactive Workshop",
+  "short_name": "Garage 3D",
+  "description": "Interaktive 3D-Werkstatt für den Ford Mustang Foxbody 5.0 V8 von 1989.",
+  "lang": "de", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "any",
+  "background_color": "#111517", "theme_color": "#111517",
+  "icons": [
+    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
